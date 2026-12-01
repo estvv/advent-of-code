@@ -4,7 +4,7 @@ My goal: complete Advent of Code without AI.
 
 | Day | Difficulty | Solved (O / X) |
 |:---:|:----------:|:--------------:|
-| 1   |            |                |
+| 1   |    1/10    |        X       |
 | 2   |            |                |
 | 3   |            |                |
 | 4   |            |                |
